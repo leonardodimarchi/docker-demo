@@ -1,0 +1,13 @@
+{
+  "name": "docker-demo-api",
+  "version": "1.0.0",
+  "description": "Super simple Node API for Docker demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
